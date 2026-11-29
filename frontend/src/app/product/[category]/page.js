@@ -16,7 +16,7 @@ const fetchPerfumes = async () => {
 export default function CategoryPage({ params }) {
   const { category } = use(params);
   const [selectedCategory, setSelectedCategory] = useState(category || "all");
-  const [priceSort, setPriceSort] = useState("");
+  const [priceSort, setPriceSort] = useState("asc");
 
   const {
     data: perfumes = [], // ברירת מחדל מערך ריק בזמן טעינה
@@ -112,14 +112,12 @@ export default function CategoryPage({ params }) {
           <p>result : {filteredPerfumes.length}</p>
         </div>
         <div className="filterIcon">
-         
           <select
             className="priceSortSelect"
             id="priceSort"
             value={priceSort}
             onChange={(event) => setPriceSort(event.target.value)}
           >
-           
             <option value="asc">Lowest to highest</option>
             <option value="desc">Highest to lowest</option>
           </select>
