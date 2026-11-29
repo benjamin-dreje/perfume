@@ -34,10 +34,7 @@ export default function Card({ perfume }) {
           {scentTags.length > 0 && (
             <div className="perfumeCardScentTags" aria-label="Scent notes">
               {scentTags.map((scent, index) => (
-                <span
-                  className="perfumeCardScentTag"
-                  key={`${scent}-${index}`}
-                >
+                <span className="perfumeCardScentTag" key={`${scent}-${index}`}>
                   {scent}
                 </span>
               ))}
@@ -56,9 +53,9 @@ export default function Card({ perfume }) {
           Add <i className="fa-solid fa-cart-arrow-down"></i>
         </button>
         {/* <Link href={`/products/${perfume._id}`}> */}
-        <button type="button" className="perfumeCardDetails">
+        {/* <button type="button" className="perfumeCardDetails">
           Details
-        </button>
+        </button> */}
         {/* </Link> */}
       </div>
     </div>
