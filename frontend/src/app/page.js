@@ -33,39 +33,39 @@ export default function Home() {
           <h2 className="titleH">Explore Our Categories</h2>
         </div>
         <div className="cardContainer">
-          <article className="card">
-            <Link href="/product/men" className="cardLink">
+          <article className="categoryCard">
+            <Link href="/product/men" className="categoryCardLink">
               <img src="/menCategory.jpg" alt="Men's Perfume" />
-              <div className="cardContent">
+              <div className="categoryCardContent">
                 <h3>Men's Perfume</h3>
                 <p>Discover our collection for men</p>
               </div>
             </Link>
           </article>
 
-          <article className="card">
-            <Link href="/product/women" className="cardLink">
+          <article className="categoryCard">
+            <Link href="/product/women" className="categoryCardLink">
               <img src="/womenCategory.jpg" alt="Women's Perfume" />
-              <div className="cardContent">
+              <div className="categoryCardContent">
                 <h3>Women's Perfume</h3>
                 <p>Discover our collection for women</p>
               </div>
             </Link>
           </article>
 
-          <article className="card">
-            <Link href="/product/unisex" className="cardLink">
+          <article className="categoryCard">
+            <Link href="/product/unisex" className="categoryCardLink">
               <img src="/unisex.jpg" alt="Unisex Perfume" />
-              <div className="cardContent">
+              <div className="categoryCardContent">
                 <h3>Unisex Perfume</h3>
                 <p>Discover our collection for uinisex</p>
               </div>
             </Link>
           </article>
 
-          <article className="card all-perfumes-card">
-            <Link href="/product/all" className="cardLink">
-              <div className="cardContent">
+          <article className="categoryCard all-perfumes-card">
+            <Link href="/product/all" className="categoryCardLink">
+              <div className="categoryCardContent">
                 <h2>All Perfumes</h2>
                 <p>Discover our collection for everyone</p>
               </div>

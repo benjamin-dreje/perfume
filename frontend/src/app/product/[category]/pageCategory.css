@@ -182,7 +182,7 @@ i.fa-solid.fa-filter {
   .grid4 {
     grid-template-columns: 1fr 1fr;
   }
-  button.details {
+  button.perfumeCardDetails {
     display: none;
   }
 

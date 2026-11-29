@@ -1,4 +1,4 @@
-.card {
+.perfumeCard {
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
   overflow: hidden;
@@ -11,50 +11,53 @@
   height: 100%;
 }
 
-.card:hover {
+.perfumeCard:hover {
   transform: translateY(-5px);
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
   cursor: pointer;
 }
-.linkCard {
+.perfumeCardLink {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
   text-decoration: none;
   color: inherit;
 }
-.imageWrapper {
+.perfumeCardImageWrapper {
   width: 100%;
   height: 200px; /* הגובה שאתה רוצה */
   background-color: #f0f0f0; /* צבע אפור שמונע חלל ריק בטעינה */
   overflow: hidden;
 }
-.image {
+.perfumeCardImage {
   width: 100%;
   height: 100%;
   object-fit: cover;
   background-color: #f0f0f0;
 }
 
-.cardInfo {
+.perfumeCardInfo {
   padding: 16px;
   flex-grow: 1; /* הוספה - זה ידחוף את הכפתורים למטה */
   display: flex;
   flex-direction: column;
 }
 
-.cardInfo .title {
+.perfumeCardTitle {
   font-size: 1.2rem;
   font-weight: bold;
   margin-bottom: 8px;
   color: #333;
 }
 
-.cardScentTags {
+.perfumeCardScentTags {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
   margin-bottom: 12px;
 }
 
-.cardScentTag {
+.perfumeCardScentTag {
   padding: 4px 7px;
   border: 1px solid #e5dbe6;
   border-radius: 12px;
@@ -64,7 +67,7 @@
   line-height: 1.2;
 }
 
-.cardInfo .price {
+.perfumeCardPrice {
   font-size: 1.1rem;
   font-weight: bold;
   color: #8b5a8e;
@@ -72,14 +75,14 @@
   margin-top: auto;
 }
 
-.cardButton {
+.perfumeCardButtons {
   padding: 0 16px 16px;
   display: flex;
   gap: 8px;
 }
 
-.add,
-.details {
+.perfumeCardAdd,
+.perfumeCardDetails {
   flex: 1;
   padding: 8px 16px;
   border: none;
@@ -89,53 +92,53 @@
   transition: background-color 0.3s ease;
 }
 
-.add {
+.perfumeCardAdd {
   background-color: #8b5a8e;
   color: white;
 }
 
-.add:hover {
+.perfumeCardAdd:hover {
   background-color: #7a4a7e;
 }
 
-.details {
+.perfumeCardDetails {
   background-color: #f0f0f0;
   color: #333;
   height: 100%;
 }
 
-.details:hover {
+.perfumeCardDetails:hover {
   background-color: #e0e0e0;
 }
 
 @media (max-width: 480px) {
-  .cardInfo {
+  .perfumeCardInfo {
     padding: 12px 10px;
   }
 
-  .cardInfo .title {
+  .perfumeCardTitle {
     font-size: 1rem;
   }
 
-  .cardScentTags {
+  .perfumeCardScentTags {
     gap: 5px;
   }
 
-  .cardScentTag {
+  .perfumeCardScentTag {
     padding: 3px 6px;
     font-size: 0.68rem;
   }
 
-  .cardInfo .price {
+  .perfumeCardPrice {
     font-size: 1rem;
   }
 
-  .cardButton {
+  .perfumeCardButtons {
     padding: 0 10px 12px;
   }
 
-  .add,
-  .details {
+  .perfumeCardAdd,
+  .perfumeCardDetails {
     padding: 8px 6px;
     font-size: 0.8rem;
   }

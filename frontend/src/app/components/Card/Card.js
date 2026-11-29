@@ -17,35 +17,46 @@ export default function Card({ perfume }) {
     addToCart(productWithDefaults, 1);
   };
   return (
-    // <Link className="linkCard" href={`/products/${perfume._id}`}>
-    <div className="card">
-      <Link className="linkCard" href={`/products/${perfume._id}`}>
+    // <Link className="perfumeCardLink" href={`/products/${perfume._id}`}>
+    <div className="perfumeCard">
+      <Link className="perfumeCardLink" href={`/products/${perfume._id}`}>
         {/* עטיפה לתמונה כדי לשמור על גובה קבוע */}
-        <div className="imageWrapper">
-          <img className="image" src={image} alt={title ?? "Card image"} />
+        <div className="perfumeCardImageWrapper">
+          <img
+            className="perfumeCardImage"
+            src={image}
+            alt={title ?? "Card image"}
+          />
         </div>
 
-        <div className="cardInfo">
-          <h3 className="title">{title}</h3>
+        <div className="perfumeCardInfo">
+          <h3 className="perfumeCardTitle">{title}</h3>
           {scentTags.length > 0 && (
-            <div className="cardScentTags" aria-label="Scent notes">
+            <div className="perfumeCardScentTags" aria-label="Scent notes">
               {scentTags.map((scent, index) => (
-                <span className="cardScentTag" key={`${scent}-${index}`}>
+                <span
+                  className="perfumeCardScentTag"
+                  key={`${scent}-${index}`}
+                >
                   {scent}
                 </span>
               ))}
             </div>
           )}
 
-          <div className="price">${price}</div>
+          <div className="perfumeCardPrice">${price}</div>
         </div>
       </Link>
-      <div className="cardButton">
-        <button type="button" onClick={handleAddToCart} className="add">
+      <div className="perfumeCardButtons">
+        <button
+          type="button"
+          onClick={handleAddToCart}
+          className="perfumeCardAdd"
+        >
           Add <i className="fa-solid fa-cart-arrow-down"></i>
         </button>
         {/* <Link href={`/products/${perfume._id}`}> */}
-        <button type="button" className="details">
+        <button type="button" className="perfumeCardDetails">
           Details
         </button>
         {/* </Link> */}
