@@ -7,7 +7,7 @@ export default function Home() {
       <section className="heroSection">
         <div className="containerHome">
           <div className="homeImage">
-            <img src="/hero05.jpg" alt="Perfume" />
+            <img src="/hero05.webp" alt="Perfume" />
           </div>
           <div className="homeText">
             <div className="info">
@@ -35,7 +35,7 @@ export default function Home() {
         <div className="cardContainer">
           <article className="categoryCard">
             <Link href="/product/men" className="categoryCardLink">
-              <img src="/menCategory.jpg" alt="Men's Perfume" />
+              <img src="/menCategory.webp" alt="Men's Perfume" />
               <div className="categoryCardContent">
                 <h3>Men's Perfume</h3>
                 <p>Discover our collection for men</p>
@@ -45,7 +45,7 @@ export default function Home() {
 
           <article className="categoryCard">
             <Link href="/product/women" className="categoryCardLink">
-              <img src="/womenCategory.jpg" alt="Women's Perfume" />
+              <img src="/womenCategory.webp" alt="Women's Perfume" />
               <div className="categoryCardContent">
                 <h3>Women's Perfume</h3>
                 <p>Discover our collection for women</p>
@@ -55,7 +55,7 @@ export default function Home() {
 
           <article className="categoryCard">
             <Link href="/product/unisex" className="categoryCardLink">
-              <img src="/unisex.jpg" alt="Unisex Perfume" />
+              <img src="/unisex.webp" alt="Unisex Perfume" />
               <div className="categoryCardContent">
                 <h3>Unisex Perfume</h3>
                 <p>Discover our collection for uinisex</p>
